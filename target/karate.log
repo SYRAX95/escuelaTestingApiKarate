@@ -1,0 +1,53 @@
+09:18:53.576 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': --tags=@TEST-5
+09:18:53.893 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+09:18:55.814 [main] INFO  com.intuit.karate - karate.env system property was: null 
+09:18:55.890 [main] ERROR com.intuit.karate - classpath:examples/users/users.feature:6
+* def jsonCrearMascota = read('classpath:example/jsonData/crearMascota.json')
+js failed:
+>>>>
+01: read('classpath:example/jsonData/crearMascota.json')
+<<<<
+org.graalvm.polyglot.PolyglotException: not found: example/jsonData/crearMascota.json
+- com.intuit.karate.resource.ResourceUtils.getResource(ResourceUtils.java:126)
+- com.intuit.karate.core.ScenarioFileReader.toResource(ScenarioFileReader.java:129)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:109)
+- <js>.:program(Unnamed:1)
+
+classpath:examples/users/users.feature:6
+09:18:55.931 [main] INFO  com.intuit.karate - karate.env system property was: null 
+09:18:55.942 [main] ERROR com.intuit.karate - classpath:examples/users/users.feature:6
+* def jsonCrearMascota = read('classpath:example/jsonData/crearMascota.json')
+js failed:
+>>>>
+01: read('classpath:example/jsonData/crearMascota.json')
+<<<<
+org.graalvm.polyglot.PolyglotException: not found: example/jsonData/crearMascota.json
+- com.intuit.karate.resource.ResourceUtils.getResource(ResourceUtils.java:126)
+- com.intuit.karate.core.ScenarioFileReader.toResource(ScenarioFileReader.java:129)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:109)
+- <js>.:program(Unnamed:1)
+
+classpath:examples/users/users.feature:6
+09:18:55.958 [main] INFO  com.intuit.karate - karate.env system property was: null 
+09:18:55.982 [main] ERROR com.intuit.karate - classpath:examples/users/users.feature:6
+* def jsonCrearMascota = read('classpath:example/jsonData/crearMascota.json')
+js failed:
+>>>>
+01: read('classpath:example/jsonData/crearMascota.json')
+<<<<
+org.graalvm.polyglot.PolyglotException: not found: example/jsonData/crearMascota.json
+- com.intuit.karate.resource.ResourceUtils.getResource(ResourceUtils.java:126)
+- com.intuit.karate.core.ScenarioFileReader.toResource(ScenarioFileReader.java:129)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:109)
+- <js>.:program(Unnamed:1)
+
+classpath:examples/users/users.feature:6
